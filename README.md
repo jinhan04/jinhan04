@@ -31,3 +31,9 @@
 Web · Reversing · Pwnable · Forensics · Cryptography · Network · System
 
 자주 쓰는 도구: Python, pwntools, Burp Suite, Ghidra, IDA Pro, Wireshark
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jinhan04/jinhan04/output/snake-dark.svg" />
+  <img alt="잔디를 먹는 뱀 애니메이션" src="https://raw.githubusercontent.com/jinhan04/jinhan04/output/snake.svg" />
+</picture>
